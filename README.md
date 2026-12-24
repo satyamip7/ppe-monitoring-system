@@ -50,4 +50,6 @@ python PPE_monitor.py
 *(Place `yolov8n.pt`, `vest_best.pt`, and `helmet_best.pt` inside the `ppe-detector` folder before running.)*
 
 ## Author
+## License
+Copyright © 2026 Satyam Yadav. All rights reserved. Shared for portfolio showcase only—do not copy, redistribute, or submit as your own work without permission.
 **Satyam Yadav** — B.Tech CSE
