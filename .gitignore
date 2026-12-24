@@ -1,0 +1,18 @@
+# Java / Maven / IntelliJ
+target/
+.idea/
+*.iml
+*.class
+# Python / PyCharm
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Heavy local files and snapshots
+violations/
+*.csv
+*.pt
+*.mp4
+*.jpg
+*.png
+!screenshots/*.png
