@@ -12,7 +12,7 @@ from ultralytics import YOLO
 # ===================== SETTINGS =====================
 BASE_DIR = Path(__file__).resolve().parent
 
-# Video check ke liye test.mp4 ON hai | Webcam ke liye '#' ulta kar do
+
 SOURCE = 0
 # SOURCE = BASE_DIR / "test.mp4"
 
@@ -20,12 +20,12 @@ SOURCE = 0
 API_URL = "http://localhost:8080/api/violations"
 CAMERA_ID = "CAM-01"
 
-IMGSZ = 640               # 3 models ke saath CPU par smoother speed ke liye
-COOLDOWN_SEC = 5.0        # Alert log, snapshot aur beep ke beech ka gap (seconds)
-ENABLE_BEEP = True        # Windows beep sound on/off
-SHOW_PERSON_BOXES = True  # False karoge to sirf total PERSONS count dikhega
+IMGSZ = 640               
+COOLDOWN_SEC = 5.0        
+ENABLE_BEEP = True        
+SHOW_PERSON_BOXES = True  
 
-# Person pehle rakha hai taaki Helmet/Vest boxes hamesha upar saaf dikhein
+
 MODEL_CONFIGS = [
     {"name": "Person", "path": BASE_DIR / "yolov8n.pt", "conf": 0.40, "classes": [0]},
     {"name": "Vest", "path": BASE_DIR / "vest_best.pt", "conf": 0.40, "classes": None},
@@ -215,7 +215,7 @@ def main():
 
                 print(f"[ALERT] {ts_str} | Persons: {person_count} | Violations: {len(violations)}")
 
-                # Background mein beep aur Spring Boot API call
+                
                 threading.Thread(target=play_beep, daemon=True).start()
                 threading.Thread(
                     target=send_to_backend,
